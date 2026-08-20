@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plantilla de Correo - Red Rejuvenece</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+    * {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+
+<body style="margin: 0; padding: 0; background-color: #f4f4f4; font-family: 'Poppins', sans-serif">
+  <!-- CONTENEDOR PRINCIPAL -->
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f4f4f4; padding: 20px 0">
+    <tr>
+      <td align="center">
+        <!-- TABLA MAESTRA DEL EMAIL (Ancho estándar: 600px) -->
+        <table role="presentation" cellpadding="0" cellspacing="0" width="600" style="background-color: #ffffff; border-collapse: collapse; width: 600px; max-width: 600px">
+          <!-- 1. SECCIÓN LOGO -->
+          <tr>
+            <td align="center" style="padding: 25px 20px 15px 20px">
+              <a href="https://redrejuvenece.com" target="_blank" rel="noopener noreferrer">
+                <img src="https://redrejuvenece.com/web/image/558491-f58287f4/Logo%20color.png" alt="Red Rejuvenece - Logo" width="160" style="display: block; width: 160px; max-width: 160px; height: auto; border: 0" />
+              </a>
+            </td>
+          </tr>
+
+          <!-- LÍNEA SEPARADORA -->
+          <tr>
+            <td align="center" style="padding: 0 40px">
+              <hr style="border: 0; border-top: 1px solid #c2c2c2; margin: 0" />
+            </td>
+          </tr>
+
+          <!-- 2. TITULAR Y HEADING PRINCIPAL -->
+          <tr>
+            <td align="center" style="padding: 20px 0">
+              <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse">
+                <tr>
+                  <td align="center" style="padding: 25px 30px 15px 30px; border-left: 12px solid #48377d; border-right: 12px solid #48377d">
+                    <h1 style="margin: 0 0 15px 0; color: #48377d; font-size: 42px; font-weight: 400; line-height: 1.1">
+                      <span style="font-weight: 700;">Especiales</span>
+                      <br />
+                      de Temporada
+                    </h1>
+
+                    <!-- LÍNEA RECTA DEBAJO DE ESPECIALES DE TEMPORADA -->
+                    <div style="width: 130px; height: 1px; background-color: #c2c2c2; margin: 15px auto 20px auto"></div>
+
+                    <!-- TEXTOS ACTUALIZADOS -->
+                    <p style="color: #333333; font-weight: 400; font-size: 15px; line-height: 1.5; text-align: center"">
+                      <span style=" color: #111111; font-weight: 600; text-align: center">¡Hola, {{name}}! 👋 </span> <br /> <br />
+                      Ya están disponibles nuestros
+                      <strong style="font-weight: 600;">Especiales de Temporada</strong>.
+                      <br />
+                      Entra a nuestra tienda en línea y descubre las
+                      <br />
+                      promociones seleccionadas para ti.
+                    </p>
+
+                    <!-- Botón VER OFERTAS -->
+                    <table role="presentation" cellpadding="0" cellspacing="0" style="margin: 0 auto">
+                      <tr>
+                        <td align="center" style="background-color: #48377d; border-radius: 3px">
+                          <a href="https://redrejuvenece.com/promociones" target="_blank" rel="noopener noreferrer" style="color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 600; display: inline-block; vertical-align: middle; line-height: 38px; padding: 0px 24px; letter-spacing: 0.5px">VER OFERTAS</a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 3. BANNER PRINCIPAL (35% OFF + IMAGEN DERECHA) -->
+          <tr>
+            <td style="background-color: #48377d">
+              <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse">
+                <tr>
+                  <!-- Columna Texto / Descuento -->
+                  <td width="42%" valign="middle" style="padding: 20px 10px 20px 25px; color: #ffffff">
+                    <div>
+                      <span style="font-size: 20px; font-weight: 400; line-height: 1">Hasta</span>
+                      <br />
+                      <span style="font-size: 52px; font-weight: 600; line-height: 1">35%</span>
+                      <span style="font-size: 20px; font-weight: 400; vertical-align: baseline">OFF</span>
+                    </div>
+                    <div style="font-size: 18px; margin-top: 2px; font-weight: 400; line-height: 1.2">
+                      en productos
+                      <br />
+                      seleccionados
+                    </div>
+                    <!-- Puntos decorativos inferior -->
+                    <div style="margin-top: 8px; font-size: 16px; letter-spacing: 2px; opacity: 0.8">••••</div>
+                  </td>
+                  <!-- Columna Imagen Oferta -->
+                  <td width="58%" valign="top" style="padding: 0">
+                    <a href="https://redrejuvenece.com/promociones" target="_blank" rel="noopener noreferrer">
+                      <img src="https://redrejuvenece.com/web/image/562734-91519f11/bolsa%20%282%29.png" alt="Promoción 35% OFF" style="display: block; width: 100%; height: auto; border: 0" />
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- SUBTÍTULO PRODUCTOS -->
+          <tr>
+            <td align="center" style="padding: 25px 20px 15px 20px; color: #48377d; font-size: 14px; font-weight: 500">✨ Descubre algunos de nuestros productos en promoción ✨</td>
+          </tr>
+
+          <!-- 4. GRID DE PRODUCTOS CON BORDES (3 COLUMNAS) -->
+          <tr>
+            <td style="padding: 0 15px 25px 15px">
+              <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse">
+                <tr>
+                  <!-- Producto 1 -->
+                  <td width="33.33%" valign="top" style="padding: 0 5px">
+                    <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border: 1px solid #c2c2c2; border-radius: 6px; padding: 15px 10px; text-align: center">
+                      <tr>
+                        <td align="center">
+                          <img src="https://redrejuvenece.com/web/image/product.template/6192/image_512/%5BACICE004%5D%20CELOSOME%20STRONG%201.1ML" alt="Celosome Strong 1.1ml" width="135" style="display: block; width: 100%; max-width: 135px; height: auto; border: 0; margin: 0 auto 15px auto" />
+                          <p style="margin: 0 0 15px 0; font-size: 13px; font-weight: 600; color: #333333; min-height: 36px; line-height: 1.3">Celosome Strong 1.1ml</p>
+                          <table role="presentation" cellpadding="0" cellspacing="0" style="margin: 0 auto">
+                            <tr>
+                              <td align="center" style="background-color: #48377d; border-radius: 3px">
+                                <a href="https://redrejuvenece.com/shop/acice004-celosome-strong-1-1ml-6192" target="_blank" rel="noopener noreferrer" style="color: #ffffff; text-decoration: none; font-size: 12px; font-weight: 400; display: inline-block; vertical-align: middle; line-height: 30px; padding: 0px 12px; text-transform: uppercase">VER OFERTA</a>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+
+                  <!-- Producto 2 -->
+                  <td width="33.33%" valign="top" style="padding: 0 5px">
+                    <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border: 1px solid #c2c2c2; border-radius: 6px; padding: 15px 10px; text-align: center">
+                      <tr>
+                        <td align="center">
+                          <img src="https://redrejuvenece.com/web/image/product.template/7593/image_512/%5BACIUB001%5D%20ULTRA%20BODY%20VIAL%2060%20CC" alt="Ultra Body Vial 60 CC" width="135" style="display: block; width: 100%; max-width: 135px; height: auto; border: 0; margin: 0 auto 15px auto" />
+                          <p style="margin: 0 0 15px 0; font-size: 13px; font-weight: 600; color: #333333; min-height: 36px; line-height: 1.3">Ultra Body Vial 60 CC</p>
+                          <table role="presentation" cellpadding="0" cellspacing="0" style="margin: 0 auto">
+                            <tr>
+                              <td align="center" style="background-color: #48377d; border-radius: 3px">
+                                <a href="https://redrejuvenece.com/shop/aciub001-ultra-body-vial-60-cc-7593" target="_blank" rel="noopener noreferrer" style="color: #ffffff; text-decoration: none; font-size: 12px; font-weight: 400; display: inline-block; vertical-align: middle; line-height: 30px; padding: 0px 12px; text-transform: uppercase">VER OFERTA</a>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+
+                  <!-- Producto 3 -->
+                  <td width="33.33%" valign="top" style="padding: 0 5px">
+                    <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border: 1px solid #c2c2c2; border-radius: 6px; padding: 15px 10px; text-align: center">
+                      <tr>
+                        <td align="center">
+                          <img src="https://redrejuvenece.com/web/image/product.product/6194/image_1024/%5BTOXBL012%5D%20THE%20BLACK%20100%20U.I." alt="The Black 100 U.I." width="135" style="display: block; width: 100%; max-width: 135px; height: auto; border: 0; margin: 0 auto 15px auto" />
+                          <p style="margin: 0 0 15px 0; font-size: 13px; font-weight: 600; color: #333333; min-height: 36px; line-height: 1.3">The Black 100 U.I.</p>
+                          <table role="presentation" cellpadding="0" cellspacing="0" style="margin: 0 auto">
+                            <tr>
+                              <td align="center" style="background-color: #48377d; border-radius: 3px">
+                                <a href="https://redrejuvenece.com/shop/toxbl012-the-black-100-u-i-7592" target="_blank" rel="noopener noreferrer" style="color: #ffffff; text-decoration: none; font-size: 12px; font-weight: 400; display: inline-block; vertical-align: middle; line-height: 30px; padding: 0px 12px; text-transform: uppercase">VER OFERTA</a>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 5. SECCIÓN WHATSAPP -->
+          <tr>
+            <td style="padding: 0 20px 25px 20px">
+              <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="background-color: #48377d; border-radius: 8px; border-collapse: collapse;">
+                <tr>
+                  <!-- Ícono WhatsApp grande (Izquierda) - REEMPLAZAR SRC -->
+                  <td width="30%" align="center" valign="middle" style="padding: 0px; border-right: 1px solid #ffffff">
+                    <img src="https://redrejuvenece.com/web/image/562737-7ec3f02d/WHATSAPP-1.png" alt="WhatsApp Icon" width="125" style="display: block; width: 125px; height: auto; border: 0" />
+                  </td>
+                  <!-- Contenido WhatsApp (Derecha) -->
+                  <td width="70%" align="center" valign="middle" style="padding: 20px 15px; color: #ffffff">
+                    <p style="margin: 0 0 8px 0; font-size: 13px; font-weight: 400;">
+                      <span style="margin: 0; font-size: 16px; font-weight: 400">¿Tienes dudas o necesitas asesoría?</span> <br />
+                      Escríbenos por WhatsApp
+                    </p>
+                    <!-- Cápsula / Botón con Número de WhatsApp -->
+                    <table role="presentation" cellpadding="0" cellspacing="0" style="margin: 0 auto 10px auto">
+                      <tr>
+                        <td align="center" style="background-color: #ffffff; border-radius: 20px; padding: 6px 18px">
+                          <table role="presentation" cellpadding="0" cellspacing="0">
+                            <tr>
+                              <td style="vertical-align: middle; padding-right: 8px">
+                                <!-- REEMPLAZAR SRC POR TU ICONO CHICO DE WHATSAPP -->
+                                <img src="https://redrejuvenece.com/web/image/562628-a857547e/WHATSAPP.png" alt="WA Logo" width="14" style="display: block; width: 24px; height: auto; border: 0" />
+                              </td>
+                              <td style="vertical-align: middle; font-size: 14px; font-weight: 700; color: #48377d">
+                                <a href="https://wa.me/526672019443" target="_blank" rel="noopener noreferrer" style="color: #48377d; text-decoration: none">+52 667 201 9443</a>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                    <p style="margin: 0; font-size: 12px; font-weight: 400;">Te atenderemos con gusto.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 6. BENEFICIOS / CARACTERÍSTICAS CON ÍCONOS EN IMG -->
+          <tr>
+            <td style="padding: 10px 15px 25px 15px">
+              <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse">
+                <tr>
+                  <!-- Ícono 1 -->
+                  <td width="25%" valign="middle" style="padding: 0 3px">
+                    <table role="presentation" cellpadding="0" cellspacing="0" width="100%">
+                      <tr>
+                        <td width="35" align="center" valign="middle" style="padding-right: 2px">
+                          <img src="https://redrejuvenece.com/web/image/562632-e9542bff/PRODUCTOS-ORIGINALES.png" alt="Productos 100% originales" width="50" style="display: block; width: 50px; height: auto; border: 0" />
+                        </td>
+                        <td align="left" valign="middle">
+                          <p style="margin: 0; font-size: 10px; color: #333333; font-weight: 600; line-height: 1.5">
+                            Productos<br />100% originales
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+
+                  <!-- Ícono 2 -->
+                  <td width="25%" valign="middle" style="padding: 0 3px">
+                    <table role="presentation" cellpadding="0" cellspacing="0" width="100%">
+                      <tr>
+                        <td width="35" align="center" valign="middle" style="padding-right: 2px">
+                          <img src="https://redrejuvenece.com/web/image/562630-f4f74718/COMPRA-SEGURA.png" alt="Compra segura en línea" width="50" style="display: block; width: 50px; height: auto; border: 0" />
+                        </td>
+                        <td align="left" valign="middle">
+                          <p style="margin: 0; padding: 0; font-size: 10px; color: #333333; font-weight: 600; line-height: 1.5">
+                            Compra segura<br />en línea
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+
+                  <!-- Ícono 3 -->
+                  <td width="25%" valign="middle" style="padding: 0 3px">
+                    <table role="presentation" cellpadding="0" cellspacing="0" width="100%">
+                      <tr>
+                        <td width="35" align="center" valign="middle" style="padding-right: 2px">
+                          <img src="https://redrejuvenece.com/web/image/562631-e903d771/ENV%C3%8DOS-A-TODO-M%C3%89XICO.png" alt="Envíos a todo México" width="50" style="display: block; width: 50px; height: auto; border: 0" />
+                        </td>
+                        <td align="left" valign="middle">
+                          <p style="margin: 0; font-size: 10px; color: #333333; font-weight: 600; line-height: 1.5">
+                            Envíos a todo<br />México
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+
+                  <!-- Ícono 4 -->
+                  <td width="25%" valign="middle" style="padding: 0 3px">
+                    <table role="presentation" cellpadding="0" cellspacing="0" width="100%">
+                      <tr>
+                        <td width="35" align="center" valign="middle" style="padding-right: 2px">
+                          <img src="https://redrejuvenece.com/web/image/562629-1a32bdba/ATENCI%C3%93N-A-PROFESIONALES.png" alt="Atención a profesionales" width="50" style="display: block; width: 50px; height: auto; border: 0" />
+                        </td>
+                        <td align="left" valign="middle">
+                          <p style="margin: 0; font-size: 10px; color: #333333; font-weight: 600; line-height: 1.5">
+                            Atención a<br />profesionales
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- LÍNEA SEPARADORA DEBAJO DE LOS ÍCONOS -->
+          <tr>
+            <td align="center" style="padding: 0 20px 25px 20px">
+              <hr style="border: 0; border-top: 1px solid #c2c2c2; margin: 0" />
+            </td>
+          </tr>
+
+          <!-- 7. FOOTER / SECCIÓN INFERIOR -->
+          <tr>
+            <td style="padding: 0 30px 30px 30px; text-align: center">
+              <p style="margin: 0 0 10px 0; color: #737373; font-size: 11px; line-height: 1.5">
+                Recibiste este correo porque formas parte de nuestra lista de clientes y
+                <br />
+                actualizaciones de Red Rejuvenece.
+              </p>
+              <p style="margin: 0; color: #737373; font-size: 11px; line-height: 1.5">
+                ¿Ya no deseas recibir nuestras promociones? Puedes
+                <a href="https://redrejuvenece.com/unsubscribe" target="_blank" rel="noopener noreferrer" style="color: #48377d; text-decoration: underline">darte de baja aquí</a>.
+              </p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+
+</html>
