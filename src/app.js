@@ -1,13 +1,20 @@
 import { sendEmails } from './controllers/campaignController.js';
-import clientesRaw from './data/emails.json' with { type: 'json' };
+import { bouncedEmails } from './data/bounced_emails.js';
+import clientesRaw from './data/demoEmails.json' with { type: 'json' };
 
-const clientList = clientesRaw.map((user) => ({
-  email: user.email,
-  name: user.name,
-}));
+const clientList = clientesRaw
+  .map((user) => ({
+    email: user.email.trim(),
+    name: user.name,
+  }))
+  .filter((client) => !bouncedEmails.has(client.email.toLowerCase()));
+
+const omittedCount = clientesRaw.length - clientList.length;
 
 async function startMailing() {
-  console.log('Iniciando envíos...');
+  console.log(
+    `Iniciando envíos... ${clientList.length} destinatarios (${omittedCount} omitidos por rebote).`,
+  );
 
   for (const client of clientList) {
     try {

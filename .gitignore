@@ -5,7 +5,11 @@ node_modules/
 .env
 .env.local
 .env.*.local
-src/data/*
+
+#Data email
+src/data/demoEmails.json
+src/data/demoEmails.md
+src/data/emails.json
 
 # Logs
 logs/
