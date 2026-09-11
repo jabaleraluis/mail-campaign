@@ -8,7 +8,7 @@ const __dirname = path.dirname(__filename);
 
 export async function sendEmails(email, name) {
   try {
-    const templatePath = path.join(__dirname, '../templates/RJ/promv2.html');
+    const templatePath = path.join(__dirname, '../templates/RJ/promv3.html');
     let htmlContent = fs.readFileSync(templatePath, 'utf8');
 
     htmlContent = htmlContent.replace('{{name}}', name);
@@ -16,7 +16,7 @@ export async function sendEmails(email, name) {
     const { data, err } = await resendClient.emails.send({
       from: `${process.env.FROM_NAME} <${process.env.FROM_EMAIL}>`,
       to: [email],
-      subject: `Promociones de agosto✨`,
+      subject: `Promociones de septiembre✨`,
       reply_to: 'promociones@redrejuvenece.info',
       html: htmlContent,
     });

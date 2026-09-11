@@ -5,7 +5,7 @@ import clientesRaw from './data/demoEmails.json' with { type: 'json' };
 const clientList = clientesRaw
   .map((user) => ({
     email: user.email.trim(),
-    name: user.name,
+    name: user.name.split(',')[0].trim(),
   }))
   .filter((client) => !bouncedEmails.has(client.email.toLowerCase()));
 
